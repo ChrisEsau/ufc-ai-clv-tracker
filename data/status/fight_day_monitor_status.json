@@ -1,5 +1,5 @@
 {
-  "completed_at": "2026-11-29T00:28:37.568978+00:00",
+  "completed_at": "2026-11-29T00:29:43.811957+00:00",
   "current_step_id": "refresh_live_markets",
   "current_step_name": "Refresh Live Markets",
   "current_substep_id": "draftkings_event_index",
@@ -13,7 +13,7 @@
       "step_name": null,
       "substep_id": null,
       "substep_name": null,
-      "timestamp": "2026-11-29T00:28:36.672258+00:00"
+      "timestamp": "2026-11-29T00:29:42.975408+00:00"
     },
     {
       "event": "step_started",
@@ -22,7 +22,7 @@
       "step_name": "Refresh Live Markets",
       "substep_id": null,
       "substep_name": null,
-      "timestamp": "2026-11-29T00:28:36.672866+00:00"
+      "timestamp": "2026-11-29T00:29:42.976207+00:00"
     },
     {
       "event": "substep_started",
@@ -31,7 +31,7 @@
       "step_name": "Refresh Live Markets",
       "substep_id": "draftkings_event_index",
       "substep_name": "Build DraftKings Event Index",
-      "timestamp": "2026-11-29T00:28:36.673267+00:00"
+      "timestamp": "2026-11-29T00:29:42.976695+00:00"
     },
     {
       "event": "runbook_failed",
@@ -40,17 +40,17 @@
       "step_name": "Refresh Live Markets",
       "substep_id": "draftkings_event_index",
       "substep_name": "Build DraftKings Event Index",
-      "timestamp": "2026-11-29T00:28:37.568983+00:00"
+      "timestamp": "2026-11-29T00:29:43.811963+00:00"
     }
   ],
   "message": "Runbook failed",
   "mode": "production",
   "runbook_id": "fight_day_monitor_v1",
-  "started_at": "2026-11-29T00:28:36.672254+00:00",
+  "started_at": "2026-11-29T00:29:42.975403+00:00",
   "status": "failed",
   "step_index": 1,
   "step_total": 4,
   "substep_index": 1,
   "substep_total": 11,
-  "updated_at": "2026-11-29T00:28:37.569113+00:00"
+  "updated_at": "2026-11-29T00:29:43.812072+00:00"
 }
