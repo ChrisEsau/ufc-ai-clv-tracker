@@ -4820,7 +4820,7 @@
   "dispatched_runbooks": [],
   "due_runbooks": [],
   "errors": [],
-  "last_checked_at": "2026-11-29T01:10:36.225758+00:00",
+  "last_checked_at": "2026-11-29T02:14:05.650120+00:00",
   "next_due_runbook": {
     "catchup_grace_minutes": 2880,
     "display_name": "Monday Reset",
@@ -4841,7 +4841,7 @@
         "official_closing_snapshot": true,
         "snapshot_model_mode": "production"
       },
-      "minutes_late": 100.6,
+      "minutes_late": 164.09,
       "reason": "already_dispatched",
       "runbook_id": "fight_day_monitor_v1",
       "scheduled_at_local": "2026-11-28T17:30:00-06:00",
@@ -4859,7 +4859,7 @@
         "official_closing_snapshot": true,
         "snapshot_model_mode": "production"
       },
-      "minutes_late": 75.6,
+      "minutes_late": 139.09,
       "reason": "already_dispatched",
       "runbook_id": "fight_day_monitor_v1",
       "scheduled_at_local": "2026-11-28T17:55:00-06:00",
@@ -4869,5 +4869,5 @@
   ],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-11-29T01:10:36.232059+00:00"
+  "updated_at": "2026-11-29T02:14:05.652014+00:00"
 }
