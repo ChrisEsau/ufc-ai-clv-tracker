@@ -4819,7 +4819,7 @@
   "dispatched_runbooks": [],
   "due_runbooks": [],
   "errors": [],
-  "last_checked_at": "2026-12-05T10:21:30.537456+00:00",
+  "last_checked_at": "2026-12-05T19:08:50.927025+00:00",
   "next_due_runbook": {
     "catchup_grace_minutes": 180,
     "display_name": "Fight Day Monitor",
@@ -4839,7 +4839,7 @@
         "model_mode": "production",
         "snapshot_model_mode": "production"
       },
-      "minutes_late": 801.51,
+      "minutes_late": 1328.85,
       "reason": "already_dispatched",
       "runbook_id": "market_refresh_v2",
       "scheduled_at_local": "2026-12-04T15:00:00-06:00",
@@ -4849,5 +4849,5 @@
   ],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-05T10:21:30.538747+00:00"
+  "updated_at": "2026-12-05T19:08:50.929024+00:00"
 }
