@@ -4820,7 +4820,7 @@
   "dispatched_runbooks": [],
   "due_runbooks": [],
   "errors": [],
-  "last_checked_at": "2026-12-06T19:05:54.162797+00:00",
+  "last_checked_at": "2026-12-07T01:46:41.148207+00:00",
   "next_due_runbook": {
     "catchup_grace_minutes": 2880,
     "display_name": "Monday Reset",
@@ -4832,5 +4832,5 @@
   "skipped_runbooks": [],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-06T19:05:54.169980+00:00"
+  "updated_at": "2026-12-07T01:46:41.156005+00:00"
 }
