@@ -2,25 +2,6 @@
   "dispatch_history": [
     {
       "catchup_grace_minutes": 1440,
-      "dispatch_key": "market_refresh_v2:2026-07-09T15:00:America/Chicago",
-      "dispatched_at": "2026-07-09T20:49:22.388564+00:00",
-      "display_name": "Market Refresh",
-      "dry_run": false,
-      "inputs": {
-        "max_draftkings_events": "all",
-        "mode": "production",
-        "model_mode": "production",
-        "snapshot_model_mode": "production"
-      },
-      "message": "Dispatched run-market-refresh-orchestrator.yml",
-      "minutes_late": 49.37,
-      "runbook_id": "market_refresh_v2",
-      "scheduled_at_local": "2026-07-09T15:00:00-05:00",
-      "scheduled_time": "15:00",
-      "workflow_file": "run-market-refresh-orchestrator.yml"
-    },
-    {
-      "catchup_grace_minutes": 1440,
       "dispatch_key": "market_refresh_v2:2026-07-10T03:00:America/Chicago",
       "dispatched_at": "2026-07-10T08:25:45.461534+00:00",
       "display_name": "Market Refresh",
@@ -4812,40 +4793,81 @@
       "scheduled_at_local": "2026-12-18T15:00:00-06:00",
       "scheduled_time": "15:00",
       "workflow_file": "run-market-refresh-orchestrator.yml"
-    }
-  ],
-  "dispatched_runbooks": [],
-  "due_runbooks": [],
-  "errors": [],
-  "last_checked_at": "2026-12-19T20:05:29.648174+00:00",
-  "next_due_runbook": {
-    "catchup_grace_minutes": 180,
-    "display_name": "Fight Day Monitor",
-    "runbook_id": "fight_day_monitor_v1",
-    "scheduled_at_local": "2026-12-19T17:30:00-06:00",
-    "scheduled_time": "17:30",
-    "workflow_file": "run-fight-day-monitor.yml"
-  },
-  "skipped_runbooks": [
+    },
     {
-      "catchup_grace_minutes": 1440,
-      "dispatch_key": "market_refresh_v2:2026-12-18T15:00:America/Chicago",
-      "display_name": "Market Refresh",
+      "catchup_grace_minutes": 180,
+      "dispatch_key": "fight_day_monitor_v1:2026-12-19T17:30:America/Chicago",
+      "dispatched_at": "2026-12-19T23:46:02.670393+00:00",
+      "display_name": "Fight Day Monitor",
+      "dry_run": false,
       "inputs": {
         "max_draftkings_events": "all",
         "mode": "production",
         "model_mode": "production",
+        "official_closing_snapshot": true,
         "snapshot_model_mode": "production"
       },
-      "minutes_late": 1385.49,
-      "reason": "already_dispatched",
-      "runbook_id": "market_refresh_v2",
-      "scheduled_at_local": "2026-12-18T15:00:00-06:00",
-      "scheduled_time": "15:00",
-      "workflow_file": "run-market-refresh-orchestrator.yml"
+      "message": "Dispatched run-fight-day-monitor.yml",
+      "minutes_late": 16.04,
+      "runbook_id": "fight_day_monitor_v1",
+      "scheduled_at_local": "2026-12-19T17:30:00-06:00",
+      "scheduled_time": "17:30",
+      "workflow_file": "run-fight-day-monitor.yml"
     }
   ],
+  "dispatched_runbooks": [
+    {
+      "catchup_grace_minutes": 180,
+      "dispatch_key": "fight_day_monitor_v1:2026-12-19T17:30:America/Chicago",
+      "dispatched_at": "2026-12-19T23:46:02.670393+00:00",
+      "display_name": "Fight Day Monitor",
+      "dry_run": false,
+      "inputs": {
+        "max_draftkings_events": "all",
+        "mode": "production",
+        "model_mode": "production",
+        "official_closing_snapshot": true,
+        "snapshot_model_mode": "production"
+      },
+      "message": "Dispatched run-fight-day-monitor.yml",
+      "minutes_late": 16.04,
+      "runbook_id": "fight_day_monitor_v1",
+      "scheduled_at_local": "2026-12-19T17:30:00-06:00",
+      "scheduled_time": "17:30",
+      "workflow_file": "run-fight-day-monitor.yml"
+    }
+  ],
+  "due_runbooks": [
+    {
+      "catchup_grace_minutes": 180,
+      "dispatch_key": "fight_day_monitor_v1:2026-12-19T17:30:America/Chicago",
+      "display_name": "Fight Day Monitor",
+      "inputs": {
+        "max_draftkings_events": "all",
+        "mode": "production",
+        "model_mode": "production",
+        "official_closing_snapshot": true,
+        "snapshot_model_mode": "production"
+      },
+      "minutes_late": 16.04,
+      "runbook_id": "fight_day_monitor_v1",
+      "scheduled_at_local": "2026-12-19T17:30:00-06:00",
+      "scheduled_time": "17:30",
+      "workflow_file": "run-fight-day-monitor.yml"
+    }
+  ],
+  "errors": [],
+  "last_checked_at": "2026-12-19T23:46:02.670393+00:00",
+  "next_due_runbook": {
+    "catchup_grace_minutes": 180,
+    "display_name": "Fight Day Monitor",
+    "runbook_id": "fight_day_monitor_v1",
+    "scheduled_at_local": "2026-12-19T17:55:00-06:00",
+    "scheduled_time": "17:55",
+    "workflow_file": "run-fight-day-monitor.yml"
+  },
+  "skipped_runbooks": [],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-19T20:05:29.650014+00:00"
+  "updated_at": "2026-12-19T23:46:03.824045+00:00"
 }
