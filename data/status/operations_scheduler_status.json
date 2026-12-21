@@ -2,25 +2,6 @@
   "dispatch_history": [
     {
       "catchup_grace_minutes": 1440,
-      "dispatch_key": "market_refresh_v2:2026-07-10T03:00:America/Chicago",
-      "dispatched_at": "2026-07-10T08:25:45.461534+00:00",
-      "display_name": "Market Refresh",
-      "dry_run": false,
-      "inputs": {
-        "max_draftkings_events": "all",
-        "mode": "production",
-        "model_mode": "production",
-        "snapshot_model_mode": "production"
-      },
-      "message": "Dispatched run-market-refresh-orchestrator.yml",
-      "minutes_late": 25.76,
-      "runbook_id": "market_refresh_v2",
-      "scheduled_at_local": "2026-07-10T03:00:00-05:00",
-      "scheduled_time": "03:00",
-      "workflow_file": "run-market-refresh-orchestrator.yml"
-    },
-    {
-      "catchup_grace_minutes": 1440,
       "dispatch_key": "market_refresh_v2:2026-07-10T15:00:America/Chicago",
       "dispatched_at": "2026-07-10T20:25:57.243274+00:00",
       "display_name": "Market Refresh",
@@ -4813,22 +4794,81 @@
       "scheduled_at_local": "2026-12-19T17:30:00-06:00",
       "scheduled_time": "17:30",
       "workflow_file": "run-fight-day-monitor.yml"
+    },
+    {
+      "catchup_grace_minutes": 2880,
+      "dispatch_key": "monday_reset_v1:2026-12-21T05:00:America/Chicago",
+      "dispatched_at": "2026-12-21T12:44:34.791687+00:00",
+      "display_name": "Monday Reset",
+      "dry_run": false,
+      "inputs": {
+        "auto_append": true,
+        "max_events": "all",
+        "mode": "production",
+        "skip_bankroll": false,
+        "skip_clv": false
+      },
+      "message": "Dispatched run-monday-reset-orchestrator.yml",
+      "minutes_late": 104.58,
+      "runbook_id": "monday_reset_v1",
+      "scheduled_at_local": "2026-12-21T05:00:00-06:00",
+      "scheduled_time": "05:00",
+      "workflow_file": "run-monday-reset-orchestrator.yml"
     }
   ],
-  "dispatched_runbooks": [],
-  "due_runbooks": [],
+  "dispatched_runbooks": [
+    {
+      "catchup_grace_minutes": 2880,
+      "dispatch_key": "monday_reset_v1:2026-12-21T05:00:America/Chicago",
+      "dispatched_at": "2026-12-21T12:44:34.791687+00:00",
+      "display_name": "Monday Reset",
+      "dry_run": false,
+      "inputs": {
+        "auto_append": true,
+        "max_events": "all",
+        "mode": "production",
+        "skip_bankroll": false,
+        "skip_clv": false
+      },
+      "message": "Dispatched run-monday-reset-orchestrator.yml",
+      "minutes_late": 104.58,
+      "runbook_id": "monday_reset_v1",
+      "scheduled_at_local": "2026-12-21T05:00:00-06:00",
+      "scheduled_time": "05:00",
+      "workflow_file": "run-monday-reset-orchestrator.yml"
+    }
+  ],
+  "due_runbooks": [
+    {
+      "catchup_grace_minutes": 2880,
+      "dispatch_key": "monday_reset_v1:2026-12-21T05:00:America/Chicago",
+      "display_name": "Monday Reset",
+      "inputs": {
+        "auto_append": true,
+        "max_events": "all",
+        "mode": "production",
+        "skip_bankroll": false,
+        "skip_clv": false
+      },
+      "minutes_late": 104.58,
+      "runbook_id": "monday_reset_v1",
+      "scheduled_at_local": "2026-12-21T05:00:00-06:00",
+      "scheduled_time": "05:00",
+      "workflow_file": "run-monday-reset-orchestrator.yml"
+    }
+  ],
   "errors": [],
-  "last_checked_at": "2026-12-21T04:41:25.863238+00:00",
+  "last_checked_at": "2026-12-21T12:44:34.791687+00:00",
   "next_due_runbook": {
-    "catchup_grace_minutes": 2880,
-    "display_name": "Monday Reset",
-    "runbook_id": "monday_reset_v1",
-    "scheduled_at_local": "2026-12-21T05:00:00-06:00",
-    "scheduled_time": "05:00",
-    "workflow_file": "run-monday-reset-orchestrator.yml"
+    "catchup_grace_minutes": 1440,
+    "display_name": "Market Refresh",
+    "runbook_id": "market_refresh_v2",
+    "scheduled_at_local": "2026-12-22T03:00:00-06:00",
+    "scheduled_time": "03:00",
+    "workflow_file": "run-market-refresh-orchestrator.yml"
   },
   "skipped_runbooks": [],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-21T04:41:25.869229+00:00"
+  "updated_at": "2026-12-21T12:44:36.051382+00:00"
 }
