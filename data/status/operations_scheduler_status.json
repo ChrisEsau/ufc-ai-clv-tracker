@@ -4819,7 +4819,7 @@
   "dispatched_runbooks": [],
   "due_runbooks": [],
   "errors": [],
-  "last_checked_at": "2026-12-29T00:31:31.951083+00:00",
+  "last_checked_at": "2026-12-29T07:56:33.226991+00:00",
   "next_due_runbook": {
     "catchup_grace_minutes": 1440,
     "display_name": "Market Refresh",
@@ -4840,7 +4840,7 @@
         "skip_bankroll": false,
         "skip_clv": false
       },
-      "minutes_late": 811.53,
+      "minutes_late": 1256.55,
       "reason": "already_dispatched",
       "runbook_id": "monday_reset_v1",
       "scheduled_at_local": "2026-12-28T05:00:00-06:00",
@@ -4850,5 +4850,5 @@
   ],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-29T00:31:32.000160+00:00"
+  "updated_at": "2026-12-29T07:56:33.234291+00:00"
 }
