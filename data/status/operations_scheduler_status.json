@@ -2,26 +2,6 @@
   "dispatch_history": [
     {
       "catchup_grace_minutes": 180,
-      "dispatch_key": "fight_day_monitor_v1:2026-07-18T17:30:America/Chicago",
-      "dispatched_at": "2026-07-18T22:53:39.874916+00:00",
-      "display_name": "Fight Day Monitor",
-      "dry_run": false,
-      "inputs": {
-        "max_draftkings_events": "all",
-        "mode": "production",
-        "model_mode": "production",
-        "official_closing_snapshot": true,
-        "snapshot_model_mode": "production"
-      },
-      "message": "Dispatched run-fight-day-monitor.yml",
-      "minutes_late": 23.66,
-      "runbook_id": "fight_day_monitor_v1",
-      "scheduled_at_local": "2026-07-18T17:30:00-05:00",
-      "scheduled_time": "17:30",
-      "workflow_file": "run-fight-day-monitor.yml"
-    },
-    {
-      "catchup_grace_minutes": 180,
       "dispatch_key": "fight_day_monitor_v1:2026-07-18T17:55:America/Chicago",
       "dispatched_at": "2026-07-18T23:56:44.628734+00:00",
       "display_name": "Fight Day Monitor",
@@ -4814,13 +4794,11 @@
       "scheduled_at_local": "2026-12-29T03:00:00-06:00",
       "scheduled_time": "03:00",
       "workflow_file": "run-market-refresh-orchestrator.yml"
-    }
-  ],
-  "dispatched_runbooks": [
+    },
     {
       "catchup_grace_minutes": 1440,
-      "dispatch_key": "market_refresh_v2:2026-12-29T03:00:America/Chicago",
-      "dispatched_at": "2026-12-29T16:20:48.941234+00:00",
+      "dispatch_key": "market_refresh_v2:2026-12-29T15:00:America/Chicago",
+      "dispatched_at": "2026-12-29T22:36:30.029606+00:00",
       "display_name": "Market Refresh",
       "dry_run": false,
       "inputs": {
@@ -4830,17 +4808,38 @@
         "snapshot_model_mode": "production"
       },
       "message": "Dispatched run-market-refresh-orchestrator.yml",
-      "minutes_late": 440.82,
+      "minutes_late": 96.5,
       "runbook_id": "market_refresh_v2",
-      "scheduled_at_local": "2026-12-29T03:00:00-06:00",
-      "scheduled_time": "03:00",
+      "scheduled_at_local": "2026-12-29T15:00:00-06:00",
+      "scheduled_time": "15:00",
+      "workflow_file": "run-market-refresh-orchestrator.yml"
+    }
+  ],
+  "dispatched_runbooks": [
+    {
+      "catchup_grace_minutes": 1440,
+      "dispatch_key": "market_refresh_v2:2026-12-29T15:00:America/Chicago",
+      "dispatched_at": "2026-12-29T22:36:30.029606+00:00",
+      "display_name": "Market Refresh",
+      "dry_run": false,
+      "inputs": {
+        "max_draftkings_events": "all",
+        "mode": "production",
+        "model_mode": "production",
+        "snapshot_model_mode": "production"
+      },
+      "message": "Dispatched run-market-refresh-orchestrator.yml",
+      "minutes_late": 96.5,
+      "runbook_id": "market_refresh_v2",
+      "scheduled_at_local": "2026-12-29T15:00:00-06:00",
+      "scheduled_time": "15:00",
       "workflow_file": "run-market-refresh-orchestrator.yml"
     }
   ],
   "due_runbooks": [
     {
       "catchup_grace_minutes": 1440,
-      "dispatch_key": "market_refresh_v2:2026-12-29T03:00:America/Chicago",
+      "dispatch_key": "market_refresh_v2:2026-12-29T15:00:America/Chicago",
       "display_name": "Market Refresh",
       "inputs": {
         "max_draftkings_events": "all",
@@ -4848,21 +4847,21 @@
         "model_mode": "production",
         "snapshot_model_mode": "production"
       },
-      "minutes_late": 440.82,
+      "minutes_late": 96.5,
       "runbook_id": "market_refresh_v2",
-      "scheduled_at_local": "2026-12-29T03:00:00-06:00",
-      "scheduled_time": "03:00",
+      "scheduled_at_local": "2026-12-29T15:00:00-06:00",
+      "scheduled_time": "15:00",
       "workflow_file": "run-market-refresh-orchestrator.yml"
     }
   ],
   "errors": [],
-  "last_checked_at": "2026-12-29T16:20:48.941234+00:00",
+  "last_checked_at": "2026-12-29T22:36:30.029606+00:00",
   "next_due_runbook": {
     "catchup_grace_minutes": 1440,
     "display_name": "Market Refresh",
     "runbook_id": "market_refresh_v2",
-    "scheduled_at_local": "2026-12-29T15:00:00-06:00",
-    "scheduled_time": "15:00",
+    "scheduled_at_local": "2026-12-30T03:00:00-06:00",
+    "scheduled_time": "03:00",
     "workflow_file": "run-market-refresh-orchestrator.yml"
   },
   "skipped_runbooks": [
@@ -4877,15 +4876,32 @@
         "skip_bankroll": false,
         "skip_clv": false
       },
-      "minutes_late": 1760.82,
+      "minutes_late": 2136.5,
       "reason": "already_dispatched",
       "runbook_id": "monday_reset_v1",
       "scheduled_at_local": "2026-12-28T05:00:00-06:00",
       "scheduled_time": "05:00",
       "workflow_file": "run-monday-reset-orchestrator.yml"
+    },
+    {
+      "catchup_grace_minutes": 1440,
+      "dispatch_key": "market_refresh_v2:2026-12-29T03:00:America/Chicago",
+      "display_name": "Market Refresh",
+      "inputs": {
+        "max_draftkings_events": "all",
+        "mode": "production",
+        "model_mode": "production",
+        "snapshot_model_mode": "production"
+      },
+      "minutes_late": 816.5,
+      "reason": "already_dispatched",
+      "runbook_id": "market_refresh_v2",
+      "scheduled_at_local": "2026-12-29T03:00:00-06:00",
+      "scheduled_time": "03:00",
+      "workflow_file": "run-market-refresh-orchestrator.yml"
     }
   ],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-29T16:20:50.211434+00:00"
+  "updated_at": "2026-12-29T22:36:31.254860+00:00"
 }
