@@ -1,25 +1,6 @@
 {
   "dispatch_history": [
     {
-      "catchup_grace_minutes": 1440,
-      "dispatch_key": "market_refresh_v2:2026-07-17T15:00:America/Chicago",
-      "dispatched_at": "2026-07-17T20:07:44.314458+00:00",
-      "display_name": "Market Refresh",
-      "dry_run": false,
-      "inputs": {
-        "max_draftkings_events": "all",
-        "mode": "production",
-        "model_mode": "production",
-        "snapshot_model_mode": "production"
-      },
-      "message": "Dispatched run-market-refresh-orchestrator.yml",
-      "minutes_late": 7.74,
-      "runbook_id": "market_refresh_v2",
-      "scheduled_at_local": "2026-07-17T15:00:00-05:00",
-      "scheduled_time": "15:00",
-      "workflow_file": "run-market-refresh-orchestrator.yml"
-    },
-    {
       "catchup_grace_minutes": 180,
       "dispatch_key": "fight_day_monitor_v1:2026-07-18T17:30:America/Chicago",
       "dispatched_at": "2026-07-18T22:53:39.874916+00:00",
@@ -4814,18 +4795,74 @@
       "scheduled_at_local": "2026-12-28T05:00:00-06:00",
       "scheduled_time": "05:00",
       "workflow_file": "run-monday-reset-orchestrator.yml"
+    },
+    {
+      "catchup_grace_minutes": 1440,
+      "dispatch_key": "market_refresh_v2:2026-12-29T03:00:America/Chicago",
+      "dispatched_at": "2026-12-29T16:20:48.941234+00:00",
+      "display_name": "Market Refresh",
+      "dry_run": false,
+      "inputs": {
+        "max_draftkings_events": "all",
+        "mode": "production",
+        "model_mode": "production",
+        "snapshot_model_mode": "production"
+      },
+      "message": "Dispatched run-market-refresh-orchestrator.yml",
+      "minutes_late": 440.82,
+      "runbook_id": "market_refresh_v2",
+      "scheduled_at_local": "2026-12-29T03:00:00-06:00",
+      "scheduled_time": "03:00",
+      "workflow_file": "run-market-refresh-orchestrator.yml"
     }
   ],
-  "dispatched_runbooks": [],
-  "due_runbooks": [],
+  "dispatched_runbooks": [
+    {
+      "catchup_grace_minutes": 1440,
+      "dispatch_key": "market_refresh_v2:2026-12-29T03:00:America/Chicago",
+      "dispatched_at": "2026-12-29T16:20:48.941234+00:00",
+      "display_name": "Market Refresh",
+      "dry_run": false,
+      "inputs": {
+        "max_draftkings_events": "all",
+        "mode": "production",
+        "model_mode": "production",
+        "snapshot_model_mode": "production"
+      },
+      "message": "Dispatched run-market-refresh-orchestrator.yml",
+      "minutes_late": 440.82,
+      "runbook_id": "market_refresh_v2",
+      "scheduled_at_local": "2026-12-29T03:00:00-06:00",
+      "scheduled_time": "03:00",
+      "workflow_file": "run-market-refresh-orchestrator.yml"
+    }
+  ],
+  "due_runbooks": [
+    {
+      "catchup_grace_minutes": 1440,
+      "dispatch_key": "market_refresh_v2:2026-12-29T03:00:America/Chicago",
+      "display_name": "Market Refresh",
+      "inputs": {
+        "max_draftkings_events": "all",
+        "mode": "production",
+        "model_mode": "production",
+        "snapshot_model_mode": "production"
+      },
+      "minutes_late": 440.82,
+      "runbook_id": "market_refresh_v2",
+      "scheduled_at_local": "2026-12-29T03:00:00-06:00",
+      "scheduled_time": "03:00",
+      "workflow_file": "run-market-refresh-orchestrator.yml"
+    }
+  ],
   "errors": [],
-  "last_checked_at": "2026-12-29T07:56:33.226991+00:00",
+  "last_checked_at": "2026-12-29T16:20:48.941234+00:00",
   "next_due_runbook": {
     "catchup_grace_minutes": 1440,
     "display_name": "Market Refresh",
     "runbook_id": "market_refresh_v2",
-    "scheduled_at_local": "2026-12-29T03:00:00-06:00",
-    "scheduled_time": "03:00",
+    "scheduled_at_local": "2026-12-29T15:00:00-06:00",
+    "scheduled_time": "15:00",
     "workflow_file": "run-market-refresh-orchestrator.yml"
   },
   "skipped_runbooks": [
@@ -4840,7 +4877,7 @@
         "skip_bankroll": false,
         "skip_clv": false
       },
-      "minutes_late": 1256.55,
+      "minutes_late": 1760.82,
       "reason": "already_dispatched",
       "runbook_id": "monday_reset_v1",
       "scheduled_at_local": "2026-12-28T05:00:00-06:00",
@@ -4850,5 +4887,5 @@
   ],
   "status": "completed",
   "timezone": "America/Chicago",
-  "updated_at": "2026-12-29T07:56:33.234291+00:00"
+  "updated_at": "2026-12-29T16:20:50.211434+00:00"
 }
